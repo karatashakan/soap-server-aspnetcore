@@ -1,0 +1,10 @@
+﻿global using System;
+global using System.Collections.Generic;
+global using System.Linq;
+global using System.Text;
+global using System.Threading.Tasks;
+global using SoapServer.AspNetCore.Serialization;
+global using SoapServer.AspNetCore.MessageBodyWriter;
+global using System.ServiceModel;
+global using System.ServiceModel.Channels;
+global using System.Reflection;

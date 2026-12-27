@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/tests/">
+    <Project Path="tests/SoapServer.AspNetCore.IntegrationTests/SoapServer.AspNetCore.IntegrationTests.csproj" Id="0773a6d3-e470-4a56-849c-2c6b6a60fb3f" />
+    <Project Path="tests/SoapServer.AspNetCore.UnitTests/SoapServer.AspNetCore.UnitTests.csproj" Id="747d1c12-aac2-427b-b820-4b3888a9ef6d" />
+  </Folder>
+  <Project Path="src/SoapServer.AspNetCore/SoapServer.AspNetCore.csproj" Id="49cae0f4-a8e2-4f73-9433-eefd0d7ded68" />
+</Solution>
