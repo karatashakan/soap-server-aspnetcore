@@ -4,11 +4,27 @@
 		<TargetFramework>net8.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
+
+		<!-- NuGet Package Metadata -->
+		<PackageId>SoapServer.AspNetCore</PackageId>
+		<Version>0.1.0-alpha.1</Version>
+		<Authors>Hakan Karatas</Authors>
+		<Description>A lightweight SOAP server middleware for ASP.NET Core with SOAP 1.1, SOAP 1.2, WS-Addressing and MTOM/XOP support.</Description>
+		<PackageTags>aspnetcore dotnet csharp soap soap-server soap-middleware web-services ws-addressing mtom xop</PackageTags>
+		<PackageLicenseExpression>MIT</PackageLicenseExpression>
+		<PackageProjectUrl>https://github.com/karatashakan/soap-server-aspnetcore</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/karatashakan/soap-server-aspnetcore</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
 	</PropertyGroup>
 
 	<ItemGroup>
 		<FrameworkReference Include="Microsoft.AspNetCore.App" />
 		<PackageReference Include="System.ServiceModel.Primitives" Version="8.0.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="../../README.md" Pack="true" PackagePath="/" />
 	</ItemGroup>
 
 </Project>
